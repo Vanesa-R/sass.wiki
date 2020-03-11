@@ -37,7 +37,7 @@ Ejemplo de mapa
 
 
 # Interpolación
-Herramienta que nos permite insertar expresiones cuyo resultado, al ser evaluadas, formará un trozodel código CSS final.
+Herramienta que nos permite insertar expresiones cuyo resultado, al ser evaluadas, formará parte del código CSS final.
 
 Escritura:` #{expresión}`
 

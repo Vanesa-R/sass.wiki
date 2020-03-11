@@ -1,5 +1,5 @@
 # Variables
-Elementos típicos de lenguajes de programación en los que guardamos valores para utilizarlosposteriormente. Los tipos de datos que podemos guardar en una variable son: números, cadenas, colores,booleanos, null, listas (colección de valores) y mapas (colección de valores a los que accedemos por clave).
+Elementos típicos de lenguajes de programación en los que guardamos valores para utilizarlos posteriormente. Los tipos de datos que podemos guardar en una variable son: números, cadenas, colores, booleanos, null, listas (colección de valores) y mapas (colección de valores a los que accedemos por clave).
 
 Escritura:
 `$name: Vanesa;`

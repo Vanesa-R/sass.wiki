@@ -86,7 +86,7 @@ Extender selectores a partir de otros selectores que ya están definidos. Por ej
         }
 
 ### @at-root
-Permite que los selectores dentro de reglas con anidamiento sean movidos a la raíz del documento. Se utilizan con anidamientos avanzados que usan funciones de selección y selectores referentes al elemento padre.
+Su utilización hace que todas las reglas que contenga se generen en la raíz de la hoja de estilos en lugar de anidarse en sus selectores. Se usan frecuentemente para anidaciones avanzadas.
 
 Ejemplo:
 
@@ -98,4 +98,4 @@ Ejemplo:
         }
 
 ### @error / @warn / @debug
-Muestran mensajes informativos y valores de variables, funciones… durante el proceso de compilacióndel CSS. Por tanto, se utilizan sobre todo para depurar el código y saber dónde están los errores.
+Muestran mensajes informativos y valores de variables, funciones… durante el proceso de compilación del CSS. Se utilizan sobre todo para depurar el código y saber dónde están los errores.

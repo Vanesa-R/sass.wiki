@@ -6,6 +6,7 @@ Preprocesador que nos permite generar automáticamente CSS de manera más sencil
 * [Elementos básicos](https://github.com/Vanesa-R/sass/wiki/Elementos-b%C3%A1sicos)
 * [Directivas](https://github.com/Vanesa-R/sass/wiki/Directivas)
 * [Estructuras de control](https://github.com/Vanesa-R/sass/wiki/Estructuras-de-control)
+* [Documentar con SassDoc](https://github.com/Vanesa-R/sass/wiki/Documentar-Sass)
 
 ## Enlaces de interés:
 * [Instalación](https://sass-lang.com/install)

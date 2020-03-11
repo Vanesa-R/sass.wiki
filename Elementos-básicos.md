@@ -35,6 +35,8 @@ Ejemplo de mapa
 
 `/*! comentario */ `para comentarios de más de una línea. Este tipo de comentarios se incluirán en todos los compilados.
 
+ℹ️ `///` para [documentar](https://github.com/Vanesa-R/sass/wiki/Documentar-Sass) nuestro código.
+
 
 # Interpolación
 Herramienta que nos permite insertar expresiones cuyo resultado, al ser evaluadas, formará parte del código CSS final.

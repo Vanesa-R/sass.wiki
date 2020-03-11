@@ -6,7 +6,6 @@ Preprocesador que nos permite generar automáticamente CSS de manera más sencil
 ## Enlaces de interés:
 
 [Instalación](https://sass-lang.com/install)
-
 [Documentación](https://sass-lang.com/documentation)
 
 [SassMeister](https://www.sassmeister.com/)

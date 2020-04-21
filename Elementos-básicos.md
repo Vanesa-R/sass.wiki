@@ -12,7 +12,7 @@ Podemos utilizar valores definidos previamente.
 `$pink: #ffffff !default;`
 
 Además, podemos realizar operaciones con estos valores definidos. 
-En el siguiente ejemplo estamos dividiendo el width por dos:
+En el siguiente ejemplo estamos dividiendo el width entre dos:
 
         $width: 80%; 
         
@@ -23,7 +23,7 @@ Ejemplo de lista:
 
 `$sizes: (30px, 50px, 80px);`
 
-Ejemplo de mapa
+Ejemplo de mapa:
 
 `$breakpoint ("small": 576px, "medium": 768px, "large": 992);`
 

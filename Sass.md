@@ -1,3 +1,6 @@
+![](https://github.com/Vanesa-R/sass/blob/master/sass.png?raw=true)
+
+
 # ¿Qué es Sass?
 
 Preprocesador que nos permite generar automáticamente CSS de manera más sencilla, más fácil de optimizar y haciendo nuestro código más reutilizable. Esto se consigue gracias a sus características, pues Sass proporciona el uso de variables, funciones, directivas y estructuras de control.

@@ -1,31 +1,42 @@
 # Variables
-Elementos típicos de lenguajes de programación en los que guardamos valores para utilizarlos posteriormente. Los tipos de datos que podemos guardar en una variable son: números, cadenas, colores, booleanos, null, listas (colección de valores) y mapas (colección de valores a los que accedemos por clave).
+Elementos típicos de lenguajes de programación en los que guardamos valores para utilizarlos posteriormente. Los tipos de datos que podemos guardar en una variable son: números, cadenas de texto, colores, booleanos, null, listas y mapas.
 
-Escritura:
-`$name: Vanesa;`
+**Escritura:**
+```scss 
+$name:Vanesa;
+```
 
-Valores por defecto:
-Podemos utilizar valores definidos previamente.
+Podemos utilizar **valores definidos previamente**:
+```scss 
+$pink: #cc6699; 
 
-`$pink:#cc6699; `
-`$color-border:$pink; `
-`$pink: #ffffff !default;`
+$color-border: $pink; 
 
-Además, podemos realizar operaciones con estos valores definidos. 
+$pink: #ffffff !default;
+```
+
+
+
+Además, podemos realizar **operaciones** con estos valores definidos. 
 En el siguiente ejemplo estamos dividiendo el width entre dos:
+```scss
+$width: 80%;
 
-        $width: 80%; 
-        
-        main {
-            width: $width / 2;
-        }
+main {
+   width: $width / 2;
+}
+```
 Ejemplo de lista:
 
-`$sizes: (30px, 50px, 80px);`
+```scss
+$sizes: (30px, 50px, 80px);
+```
 
 Ejemplo de mapa:
 
-`$breakpoint ("small": 576px, "medium": 768px, "large": 992);`
+```scss 
+$breakpoint: ("small": 576px, "medium": 768px, "large": 992px);
+```
 
 
 # Comentarios
@@ -41,11 +52,15 @@ Ejemplo de mapa:
 # Interpolación
 Nos permite insertar expresiones cuyo resultado, al ser evaluadas, formarán parte del código CSS final.
 
-Escritura:` #{expresión}`
+**Escritura:**
+```scss 
+#{expresión}
+```
 
 Ejemplos de interpolación:
-
-        $name: Vanesa;
-        Página web desarrollada por #{$name}
-        $fsize: font-size;
-        #{$fsize}: 12px;
+```scss
+$name: Vanesa;
+Página web desarrollada por #{$name}
+$fsize: font-size;
+#{$fsize}: 12px;
+```

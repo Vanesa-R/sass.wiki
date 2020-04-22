@@ -1,7 +1,0 @@
-[Instalando Sass](https://github.com/Vanesa-R/sass/wiki/Instalando-Sass)
-[Sintaxis](https://github.com/Vanesa-R/sass/wiki/Sintaxis)
-[Elementos básicos](https://github.com/Vanesa-R/sass/wiki/Elementos-b%C3%A1sicos)
-[Directivas](https://github.com/Vanesa-R/sass/wiki/Directivas)
-[Estructuras de control](https://github.com/Vanesa-R/sass/wiki/Estructuras-de-control)
-[Compilar archivos Sass](https://github.com/Vanesa-R/sass/wiki/Compilar-archivos)
-[Documentar con SassDoc](https://github.com/Vanesa-R/sass/wiki/Documentar-Sass)

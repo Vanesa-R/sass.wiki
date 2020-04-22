@@ -27,20 +27,21 @@ Nos aseguramos de que todo está correctamente con `sassdoc --version`  que actu
 En el archivo scss o sass documentaremos las variables, funciones, mixin… añadiendo `///` seguidas de las anotaciones.
 
 Ejemplo:
-        
-            /// Definiendo colores
-            /// @group color
-            $red: #ff0000;
+```scss        
+/// Definiendo colores            
+/// @group color
+$red: #ff0000;
 
-            /// @group color
-            $amarillo: #d0f116;
+/// @group color
+$amarillo: #d0f116;
 
-            /// @group color
-            $verde: #16d410;
+/// @group color
+$verde: #16d410;
 
-            /// @group color
-            $azul: #3925ee;
- 
+/// @group color
+$azul: #3925ee;
+```
+
 En el cmd nos situamos en el directorio donde se encuentra el archivo del proyecto, e indicaremos la ruta del archivo con `sassdoc nombrearchivo`, por ejemplo `sassdoc main.scss`
 
 En la carpeta donde se encuentra el proyecto se habrá generado una nueva carpeta denominada sassdoc, donde encontraremos un documento HTML. Abrimos el archivo index.html y accedemos a la documentación generada del proyecto.

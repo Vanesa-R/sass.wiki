@@ -6,6 +6,7 @@
 Preprocesador que nos permite generar automáticamente CSS de manera más sencilla, más fácil de optimizar y haciendo nuestro código más reutilizable. Esto se consigue gracias a sus características, pues Sass proporciona el uso de variables, funciones, directivas y estructuras de control.
 
 ## Índice de contenidos:
+* [Instalando Sass](https://github.com/Vanesa-R/sass/wiki/Instalando-Sass)
 * [Elementos básicos](https://github.com/Vanesa-R/sass/wiki/Elementos-b%C3%A1sicos)
 * [Directivas](https://github.com/Vanesa-R/sass/wiki/Directivas)
 * [Estructuras de control](https://github.com/Vanesa-R/sass/wiki/Estructuras-de-control)

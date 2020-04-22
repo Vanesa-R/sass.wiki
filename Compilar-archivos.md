@@ -5,7 +5,7 @@ Necesitamos compilar nuestros archivos a CSS para relacionar la hoja de estilos 
 Puedes comenzar a compilar utilizando la línea de comandos. Ejemplo: `sass style.scss:style.css`
 
 
-En mi caso, realizo la compilación con **Gulp,** una herramienta de automatización de tareas. De esta manera, y escribiendo solo un par de palabras en la consola, se realizan una serie de tareas que compilan, minifican y/o renombran el código, optimizan las imágenes, etc. Su utilización mejora nuestro flujo de trabajo, aunque necesitamos tiempo para crear el archivo de Gulp _(Gulpfile)_ con todas las funcionalidades que necesitamos. 
+En mi caso, realizo la compilación con **Gulp,** una herramienta de automatización de tareas. De esta manera, y escribiendo solo un par de palabras en la consola, se realizan una serie de tareas que compilan, minifican y/o renombran el código, generan la documentación, optimizan las imágenes, etc. Su utilización mejora nuestro flujo de trabajo, aunque necesitamos tiempo para crear el archivo de Gulp _(Gulpfile)_ con todas las funcionalidades que necesitamos. 
 
 
 

@@ -2,7 +2,7 @@ Nos van a permitir desarrollar CSS de manera más óptima, organizada y reutiliz
 
 ### @if / @else
 Ejemplos:
-
+```scss
         @mixin condicion ($color){
             background: ($color);
             @if $color == white {
@@ -16,6 +16,8 @@ Ejemplos:
         .seccion {
             @include condicion (white) 
         }
+```
+```scss
         $light-theme: false;
         $dark-theme: true;
         
@@ -31,10 +33,11 @@ Ejemplos:
                 color: grey;
             }
         }
+```
 
 ### @while
 Ejemplo:
-
+```scss
         $row: 1;   
         $color-list: #ff0000, #16d410, #d0f116, #3925ee;
 
@@ -44,10 +47,11 @@ Ejemplo:
         }
         $row: $row +1;
         }
+```
 
 ### @for
 Ejemplo:
-
+```scss
         $row: 1;
         $color-list: #ff0000, #16d410, #d0f116, #3925ee;
 
@@ -56,10 +60,11 @@ Ejemplo:
                 color: #ccc;
             }
         }
+```
 
 ### @each
 Utilizado para recorrer listas y mapas. Ejemplo:
-
+```scss
         $user-list: Laura, María, Rosa;
 
         @each $u in $user-list { 
@@ -67,10 +72,11 @@ Utilizado para recorrer listas y mapas. Ejemplo:
             background: image-url("img/#{$u}.png") no repeat;
             }
         }
+```
 
 ### Funciones
 Ejemplo:
-
+```scss
         @function width-col($cols, $total){ 
             @return porcentaje($col/$total);
         }
@@ -78,4 +84,5 @@ Ejemplo:
         .aside {
             width: width-col(2, 10); 
         }
+```
         

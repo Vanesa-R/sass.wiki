@@ -83,7 +83,6 @@ Extender selectores a partir de otros selectores que ya están definidos. Por ej
             text-align: center;
             color: #fff;
             background: $alert;
-            @include
         }
         .error {
             @extend .alerta;

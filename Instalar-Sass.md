@@ -8,15 +8,15 @@ Nescesitamos tener instalado:
 
 Siguiendo las pautas de instalación, a su finalización entramos en nuestro cmd y comprobamos que están instalados todos los requisitos que necesitamos. Para ello lanzamos los siguientes comandos:
 
-`node --version` devuelve v12.16.1
+`node --version`  Devuelve v14.17.1
 
-`npm --version` devuelve 6.13.4
+`npm --version`  Devuelve 6.14.13
 
-`npx --version` devuelve 6.13.4
+`npx --version`  Devuelve 6.14.13
 
 
 * Instalamos Sass con el siguiente comando:
 
 `npm install -g sass`
 
-Nos aseguramos de que todo está correctamente con `sass --version` que actualmente devuelve 1.25.0
+Nos aseguramos de que todo está correctamente instalado con `sass --version` que actualmente devuelve 1.35.1
